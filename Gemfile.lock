@@ -97,7 +97,7 @@ DEPENDENCIES
   jekyll-redirect-from
 
 RUBY VERSION
-  ruby 3.3.10
+  ruby 3.3.14
 
 BUNDLED WITH
   4.0.3
